@@ -31,5 +31,5 @@
 
 ### 1. Clonar el repositorio
 ```bash
-git clone [https://github.com/astra-pi/Banco_Script.git](https://github.com/astra-pi/Banco_Script.git)
+git clone https://github.com/astra-pi/Banco_Script.git
 cd Banco_Script

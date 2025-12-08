@@ -20,10 +20,10 @@
 ### ✨ Funcionalidades
 | Opción | Acción | Detalles |
 | :--- | :--- | :--- |
-| **1** | 💰 **Mostrar Saldo** | Consulta el saldo disponible en tiempo real. |
-| **2** | 📥 **Ingresar Dinero** | Suma fondos a la cuenta (valida números positivos). |
-| **3** | 📤 **Sacar Dinero** | Resta fondos (verifica saldo suficiente). |
-| **4** | 🚪 **Salir** | Cierra la aplicación de forma segura. |
+| **1** | **Mostrar Saldo** | Consulta el saldo disponible en tiempo real. |
+| **2** | **Ingresar Dinero** | Suma fondos a la cuenta (valida números positivos). |
+| **3** | **Sacar Dinero** | Resta fondos (verifica saldo suficiente). |
+| **4** | **Salir** | Cierra la aplicación de forma segura. |
 
 ---
 
